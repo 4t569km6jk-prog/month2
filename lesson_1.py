@@ -6,7 +6,7 @@
 
 class Car:
     # методы:
-    # initialize - конструктор, инициализатор
+    # initialize (__init__) - конструктор, инициализатор
     def __init__(self, marka, color):
         # свойства объекта
         self.marka = marka

@@ -2,30 +2,30 @@ TRIP_COST = 20
 
 class TransportCard:
     def __init__(self, owner):
-        self._owner = owner
-        self._balance = 0
+        self.__owner = owner
+        self.__balance = 0
 
     def get_owner(self):
-        return self._owner
+        return self.__owner
 
     def get_balance(self):
-        return self._balance
+        return self.__balance
 
     def add_money(self, amount):
         if amount <= 0:
-            raise ValueError('Amount cannot be negative. Must be greater than zero.')
-        self._balance += amount
+            raise ValueError("Amount cannot be negative. Must be greater than zero.")
+        self.__balance += amount
 
 
     def pay_for_trip(self):
-        if self._balance < TRIP_COST:
-            raise ValueError('Not enough money!')
-        self._balance -= TRIP_COST
+        if self.__balance < TRIP_COST:
+            raise ValueError("Not enough money!")
+        self.__balance -= TRIP_COST
 
 
 
-owner1 = TransportCard('Kim')
-owner2 = TransportCard('Uriel')
+owner1 = TransportCard("Kim")
+owner2 = TransportCard("Uriel")
 
 owner1.add_money(100)
 
