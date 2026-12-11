@@ -33,10 +33,17 @@ class Visitor:
         return False # строка name не прошла проверку
 
 
-
-dude = Visitor("Dude")
-natasha = Visitor.from_text("  Natasha    ")
+print(Visitor.counter) # 0: объектов ещё нет
+igor = Visitor("Igor")
+almaz = Visitor.from_text("  Almaz  ")
 print(Visitor.counter)
-natasha.introduce()
-print(natasha.name == natasha.name.strip())
-print(Visitor.get_counter("hi"))
+almaz.introduce()
+print(almaz.name == almaz.name.strip())
+print(Visitor.get_counter)
+
+# dude = Visitor("Dude")
+# natasha = Visitor.from_text("  Natasha    ")
+# print(Visitor.counter)
+# natasha.introduce()
+# print(natasha.name == natasha.name.strip())
+# print(Visitor.get_counter("hi"))
